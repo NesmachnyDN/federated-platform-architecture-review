@@ -1,5 +1,7 @@
 # Federated Platform Architecture Review
 
+**Architecture case study:** [Federated platform architecture review: control plane and bounded autonomy](https://nesmachniy.ru/en/cases/federated-platform-architecture-review/) · [Русская версия кейса](https://nesmachniy.ru/cases/federated-platform-architecture-review/).
+
 <p align="center">
   <img src="assets/federated-platform-architecture-review-social-preview.svg" alt="Federated Platform Architecture Review portfolio cover" width="1000">
 </p>
